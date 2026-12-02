@@ -1,6 +1,8 @@
 # THE JOURNEY 🐍
 
-My name is Maverick!, and i are so exited for learn about programation, i love this topic, my skill in this is basic but i try learn more about this everyday, my contacts:
+Hi, my name is Maverick. I'm a computer engineer who recently graduated from college. I'm passionate about the world of computer science, especially cybersecurity, data analysis, and programming.
+I'm really looking forward to continuing to learn about this field. I still have a long way to go, but you'll never get anywhere if you don't get started.
+
 ## AUTHORS
 
 - [MaverickEngineX](https://github.com/MaverickEngineX)
