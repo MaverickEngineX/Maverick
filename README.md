@@ -13,7 +13,7 @@ I'm really looking forward to continuing to learn about this field. I still have
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=MaverickEngineX&theme=hacker&border_radius=5.7)](https://git.io/streak-stats)
 
 ##  LINKS
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://katherineoelsner.com/)
+#[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://katherineoelsner.com/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maverick-benavides/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=maverick.villalba@salesiana.edu.co)
 
