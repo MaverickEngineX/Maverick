@@ -1,2 +1,3 @@
 # MAVERICKROOM
-<img width="1536" height="1024" alt="Designer (1)" src="https://github.com/user-attachments/assets/eadd754e-ee72-4a17-b6ad-40be57d887d0" />
+<img width="1164" height="485" alt="WAZAAAAA" src="https://github.com/user-attachments/assets/339bc243-ff4e-45fa-852b-99dcae2184e8" />
+
