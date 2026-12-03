@@ -18,4 +18,4 @@ I'm really looking forward to continuing to learn about this field. I still have
 
 
 
-![Logo]<img width="1164" height="485" alt="WAZAAAAA" src="https://github.com/user-attachments/assets/ec72f414-fea0-424c-a088-7db55d4ee6bb" />
+<img width="1164" height="485" alt="WAZAAAAA" src="https://github.com/user-attachments/assets/ec72f414-fea0-424c-a088-7db55d4ee6bb" />
